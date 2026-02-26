@@ -1,0 +1,123 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    background-color:rgb(10, 17, 122) ;
+}
+.line.py-4{
+    background-color: rgb(25, 25, 31);
+}
+.imageTop {
+  align-items: center;
+}
+
+.container-fluid.imageTop{
+    background-image: linear-gradient(to right,rgb(9, 9, 80),rgb(24, 34, 119));
+    color: #ffffff;
+}
+
+.imageFund {
+  align-items: center;
+  display: flex;
+}
+
+.container-fluid.imageFund{
+    background-image: linear-gradient(to right,rgb(9, 9, 80),rgb(24, 34, 119));
+    color: #ffffff;
+    min-height: 50vh;
+    max-height: 67vh;}
+
+
+
+
+.rounded-5.text-white.p-4.p-md-5.rounded{
+    background-color: rgb(10, 17, 122);
+}
+
+.glow-on-hover {
+    width: 220px;
+    height: 50px;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    background: #111;
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 10px;
+}
+
+.glow-on-hover:before {
+    content: '';
+    background: linear-gradient(45deg, rgb(27, 61, 212));
+    position: absolute;
+    top: -2px;
+    left:-2px;
+    background-size: 400%;
+    z-index: -1;
+    filter: blur(10px);
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    animation: glowing 20s linear infinite;
+    opacity: 0;
+    transition: opacity .5s ease-in-out;
+    border-radius: 10px;
+}
+
+.glow-on-hover:active {
+    color: #000
+}
+
+.glow-on-hover:active:after {
+    background: transparent;
+}
+
+.glow-on-hover:hover:before {
+    opacity: 1;
+}
+
+.glow-on-hover:after {
+    z-index: -1;
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #111;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+}
+.banner1{
+    border-radius: 32px;
+    max-width: 100%;
+}
+
+.services-pyramid button {
+  border-radius: 30px;
+  font-weight: 500;
+}
+
+
+@media (max-width: 480px) {
+  
+.banner1{
+    border-radius: 32px;
+    min-width:100% ;
+}
+
+
+
+
+  .services-pyramid button {
+    width: 80% !important;
+  }
+
+}
+
+footer{
+    background-color: rgb(17, 17, 17);
+  padding-top: 60%;
+  
+
+}
